@@ -1,6 +1,6 @@
 # Guelph Hydrants Layer
 
-Turns the City of Guelph [Hydrants](https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData2/FeatureServer/3)
+Turns the City of Guelph [Hydrants](https://explore.guelph.ca/datasets/487caa7b670c4f8b95e77e338dc621fc_3)
 layer (3,537 municipal fire hydrants on 2026-10-09) into map-tile layers that
 OpenStreetMap mappers can add to the **JOSM** and **iD** editors as a reference
 overlay, plus a gap page listing where OSM's hydrants disagree with the City's.
